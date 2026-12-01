@@ -1,6 +1,8 @@
 # Mohammed Diab
 
-Principal Autonomy Engineer at ALL3. I work on embodied AI for robots:
+Principal Autonomy Engineer at ALL3. Ex Senior AI Engineer at Humanoid.
+
+I work on embodied AI for robots:
 
 - **World models** for predicting what a robot's actions will do
 - **Vision-language-action (VLA) models** for manipulation
