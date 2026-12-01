@@ -1,6 +1,6 @@
 # Mohammed Diab
 
-Principal Autonomy Engineer at ALL3. Ex Senior AI Engineer at Humanoid.
+Principal Autonomy Engineer at [ALL3](https://all3.com/). Ex Senior AI Engineer at [Humanoid](https://thehumanoid.ai/).
 
 I work on embodied AI for robots:
 
